@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tour Itinerary Details - Sundarban Trails</title>
+  <link rel="icon" type="image/jpeg" href="images/sundarbans.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a href="index.html" class="site-logo">Sundarban Trails</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="destination.html" class="active">Destinations</a></li>
+          <li><a href="package.html">Packages &amp; Pricing</a></li>
+          <li><a href="booking.html">Booking</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-wrapper">
+    <div class="breadcrumb-nav">
+      <a href="index.html">Home</a> &gt; <a href="destination.html">Destinations</a> &gt; <span>Itinerary</span>
+    </div>
+
+    <!-- Quick Tab Selectors -->
+    <div style="display: flex; gap: 10px; margin-bottom: 24px; flex-wrap: wrap;">
+      <button class="action-btn secondary" onclick="switchItinerary('sundarban')">Sundarbans (3D/2N)</button>
+      <button class="action-btn secondary" onclick="switchItinerary('coxsbazar')">Cox's Bazar (3D/2N)</button>
+      <button class="action-btn secondary" onclick="switchItinerary('sylhet')">Sylhet &amp; Jaflong (2D/1N)</button>
+      <button class="action-btn secondary" onclick="switchItinerary('bandarban')">Bandarban Hills (3D/2N)</button>
+    </div>
+
+    <!-- Sundarbans Panel -->
+    <article id="plan-sundarban" class="itinerary-panel" style="background: var(--surface); padding: 30px; border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow);">
+      <h1 style="color: var(--primary); margin-bottom: 8px;">Sundarbans Mangrove Safari (3 Days / 2 Nights)</h1>
+      <p style="color: var(--text-muted); margin-bottom: 20px;"><strong>Logistics:</strong> Dhaka &rarr; Khulna/Mongla Port &rarr; Kotka &rarr; Jamtola &rarr; Karamjal</p>
+      
+      <h3 style="color: var(--primary); margin-top: 16px;">Day 1: Mongla Embarkation &amp; Forest Entry</h3>
+      <p style="color: var(--text-muted); margin-bottom: 14px;">Arrival at Mongla Port via AC coach or night train. Board cruiser at 8:00 AM. Breakfast served as vessel sails through Chandpai checkpoint to secure forest clearance. Anchor near Kotka.</p>
+
+      <h3 style="color: var(--primary); margin-top: 16px;">Day 2: Sanctuary Trails &amp; Jamtola Beach</h3>
+      <p style="color: var(--text-muted); margin-bottom: 14px;">Morning silent wooden canal boat tour for bird tracking. Guided trek to Jamtola sea beach and observation watchtower. Barbecue dinner onboard.</p>
+
+      <h3 style="color: var(--primary); margin-top: 16px;">Day 3: Karamjal Breeding Center &amp; Return</h3>
+      <p style="color: var(--text-muted); margin-bottom: 20px;">Guided visit to crocodile breeding pens and deer trail. Cruiser returns to Mongla Port by 4:00 PM for scheduled transit back to Dhaka.</p>
+
+      <a href="booking.html" class="action-btn">Book Sundarbans Safari</a>
+    </article>
+
+    <!-- Cox's Bazar Panel -->
+    <article id="plan-coxsbazar" class="itinerary-panel" style="display: none; background: var(--surface); padding: 30px; border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow);">
+      <h1 style="color: var(--primary); margin-bottom: 8px;">Cox's Bazar Coastal Tour (3 Days / 2 Nights)</h1>
+      <p style="color: var(--text-muted); margin-bottom: 20px;"><strong>Logistics:</strong> Dhaka &rarr; Cox's Bazar &rarr; Marine Drive &rarr; Inani Beach &rarr; Moheshkhali</p>
+
+      <h3 style="color: var(--primary); margin-top: 16px;">Day 1: Arrival &amp; Kolatoli Sunset</h3>
+      <p style="color: var(--text-muted); margin-bottom: 14px;">Arrival via AC bus or Cox's Bazar Express train. Check-in at Kolatoli hotel. Afternoon walk across Sugandha beach and seafood dining.</p>
+
+      <h3 style="color: var(--primary); margin-top: 16px;">Day 2: Marine Drive &amp; Inani Coral Beach</h3>
+      <p style="color: var(--text-muted); margin-bottom: 14px;">Open-roof 4x4 Chander Gari drive down Marine Drive. Visit Himchari hill point and explore Inani coral reef formations.</p>
+
+      <h3 style="color: var(--primary); margin-top: 16px;">Day 3: Moheshkhali Channel Boat &amp; Departure</h3>
+      <p style="color: var(--text-muted); margin-bottom: 20px;">Morning speedboat journey to Adinath Temple on Moheshkhali Island. Return for late afternoon bus/train return to Dhaka.</p>
+
+      <a href="booking.html" class="action-btn">Book Cox's Bazar Tour</a>
+    </article>
+
+    <!-- Sylhet Panel -->
+    <article id="plan-sylhet" class="itinerary-panel" style="display: none; background: var(--surface); padding: 30px; border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow);">
+      <h1 style="color: var(--primary); margin-bottom: 8px;">Sylhet, Sreemangal &amp; Jaflong (2 Days / 1 Night)</h1>
+      <p style="color: var(--text-muted); margin-bottom: 20px;"><strong>Logistics:</strong> Dhaka &rarr; Sreemangal &rarr; Lawachara &rarr; Jaflong &rarr; Sylhet City</p>
+
+      <h3 style="color: var(--primary); margin-top: 16px;">Day 1: Sreemangal Tea Estates &amp; Rainforest</h3>
+      <p style="color: var(--text-muted); margin-bottom: 14px;">Early departure from Dhaka. Visit tea plantations and trek inside Lawachara National Park. Evening hotel check-in at Sylhet city.</p>
+
+      <h3 style="color: var(--primary); margin-top: 16px;">Day 2: Jaflong Zero Point &amp; Return</h3>
+      <p style="color: var(--text-muted); margin-bottom: 20px;">Drive to Jaflong stone beds. Engine boat ride across the clear Piyain River under the Indian Dawki bridge. Return to Dhaka by nightfall.</p>
+
+      <a href="booking.html" class="action-btn">Book Sylhet Tour</a>
+    </article>
+
+    <!-- Bandarban Panel -->
+    <article id="plan-bandarban" class="itinerary-panel" style="display: none; background: var(--surface); padding: 30px; border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow);">
+      <h1 style="color: var(--primary); margin-bottom: 8px;">Bandarban Mountain Expeditions (3 Days / 2 Nights)</h1>
+      <p style="color: var(--text-muted); margin-bottom: 20px;"><strong>Logistics:</strong> Dhaka &rarr; Bandarban Town &rarr; Nilgiri Peak &rarr; Chimbuk &rarr; Nilachal</p>
+
+      <h3 style="color: var(--primary); margin-top: 16px;">Day 1: Golden Temple &amp; Meghla Lake</h3>
+      <p style="color: var(--text-muted); margin-bottom: 14px;">Arrival in Bandarban town via AC coach. Visit Buddha Dhatu Jadi (Golden Temple) and Meghla cableway viewpoints.</p>
+
+      <h3 style="color: var(--primary); margin-top: 16px;">Day 2: Nilgiri Cloud Station &amp; Chimbuk Hill</h3>
+      <p style="color: var(--text-muted); margin-bottom: 14px;">Full day 4x4 Chander Gari ascent to Nilgiri summit at 2,200 feet above sea level. Stop at tribal settlements and Shoilo Propat waterfall.</p>
+
+      <h3 style="color: var(--primary); margin-top: 16px;">Day 3: Nilachal Tiger Hill &amp; Departure</h3>
+      <p style="color: var(--text-muted); margin-bottom: 20px;">Catch sunrise over Nilachal hills. Explore local handloom markets in town before evening bus boarding back to Dhaka.</p>
+
+      <a href="booking.html" class="action-btn">Book Bandarban Tour</a>
+    </article>
+  </main>
+
+  <button id="scrollTopBtn" title="Back to top">&#8593;</button>
+
+  <footer>
+    <p>&copy; 2026 Sundarban Trails. Department of Computing &amp; Information System, Daffodil International University.</p>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>
+    function switchItinerary(target) {
+      document.querySelectorAll('.itinerary-panel').forEach(function (panel) {
+        panel.style.display = 'none';
+      });
+      const active = document.getElementById('plan-' + target);
+      if (active) active.style.display = 'block';
+    }
+
+    const urlParams = new URLSearchParams(window.location.search);
+    const dest = urlParams.get('dest');
+    if (dest) switchItinerary(dest);
+  </script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tour Booking &amp; Estimate - Sundarban Trails</title>
+  <link rel="icon" type="image/jpeg" href="images/sundarbans.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a href="index.html" class="site-logo">Sundarban Trails</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="destination.html">Destinations</a></li>
+          <li><a href="package.html">Packages &amp; Pricing</a></li>
+          <li><a href="booking.html" class="active">Booking</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-wrapper">
+    <div class="breadcrumb-nav">
+      <a href="index.html">Home</a> &gt; <span>Booking</span>
+    </div>
+
+    <div class="form-card">
+      <h1 style="color: var(--primary); font-size: 24px; margin-bottom: 8px;">Tour Reservation &amp; Estimator</h1>
+      <p style="color: var(--text-muted); font-size: 14px; margin-bottom: 24px;">Configure your itinerary and transit options. Costs calculate automatically.</p>
+
+      <form id="tourBookingForm">
+        <div class="input-row">
+          <label for="custName">Full Name</label>
+          <input type="text" id="custName" class="form-field" required>
+        </div>
+
+        <div class="input-row">
+          <label for="custEmail">Email Address</label>
+          <input type="email" id="custEmail" class="form-field" required>
+        </div>
+
+        <div class="input-row">
+          <label for="custPhone">Phone Number</label>
+          <input type="tel" id="custPhone" class="form-field" required>
+        </div>
+
+        <div class="input-row">
+          <label for="bookingDate">Departure Date</label>
+          <input type="date" id="bookingDate" class="form-field" required>
+          <div id="dateAlertMsg" class="field-error"></div>
+        </div>
+
+        <div class="input-row">
+          <label for="bookingPkg">Select Destination</label>
+          <select id="bookingPkg" class="form-field">
+            <option value="7700" data-ac="1800" data-days="3">Sundarbans Safari (3 Days) - Base BDT 7700</option>
+            <option value="5300" data-ac="2200" data-days="3">Cox's Bazar Trip (3 Days) - Base BDT 5300</option>
+            <option value="4500" data-ac="1500" data-days="2">Sylhet Sreemangal &amp; Jaflong (2 Days) - Base BDT 4500</option>
+            <option value="6900" data-ac="1600" data-days="3">Bandarban Hills (3 Days) - Base BDT 6900</option>
+          </select>
+        </div>
+
+        <div class="input-row">
+          <label>Intercity Transport Selection</label>
+          <div style="margin-top: 6px;">
+            <label style="display: inline; font-weight: normal; margin-right: 15px;">
+              <input type="radio" name="travelTransit" value="ac" checked> <span id="lblAc">AC Coach (+BDT 1800)</span>
+            </label>
+            <label style="display: inline; font-weight: normal; margin-right: 15px;">
+              <input type="radio" name="travelTransit" value="nonac"> <span id="lblNonAc">Non-AC Coach (+BDT 800)</span>
+            </label>
+            <label style="display: inline; font-weight: normal;">
+              <input type="radio" name="travelTransit" value="train"> <span id="lblTrain">Intercity Train (+BDT 500)</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="input-row">
+          <label>Sightseeing Vehicle</label>
+          <div style="margin-top: 6px;">
+            <label style="display: inline; font-weight: normal;">
+              <input type="checkbox" id="jeepAddon"> Dedicated 4x4 Safari Jeep (+BDT 4,000 / day)
+            </label>
+          </div>
+        </div>
+
+        <div class="input-row">
+          <label for="travelerCount">Number of Travelers</label>
+          <input type="number" id="travelerCount" class="form-field" value="1" min="1" required>
+        </div>
+
+        <div class="input-row">
+          <label>Tour Category</label>
+          <input type="radio" name="tourCategory" value="standard" checked> Standard Group
+          <input type="radio" name="tourCategory" value="private" style="margin-left: 15px;"> Private Tour
+        </div>
+
+        <div class="input-row">
+          <label>Optional Enhancements</label>
+          <input type="checkbox" id="deluxeHotelAddon" value="1000"> Deluxe Hotel (+BDT 1,000)
+          <input type="checkbox" id="personalGuideAddon" value="500" style="margin-left: 10px;"> Dedicated Guide (+BDT 500)
+        </div>
+
+        <div class="input-row">
+          <label for="bookingNotes">Special Requests</label>
+          <textarea id="bookingNotes" class="form-field" rows="2"></textarea>
+        </div>
+
+        <!-- Serial Table Calculation Box -->
+        <div class="table-responsive" style="margin: 24px 0;">
+          <table class="data-table" style="font-size: 14px;">
+            <thead>
+              <tr>
+                <th style="width: 45px; text-align: center;">SL</th>
+                <th>Cost Component</th>
+                <th style="text-align: right; width: 140px;">Estimated Cost</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td style="text-align: center;">1</td>
+                <td>Package Base Rate (Per Person)</td>
+                <td style="text-align: right;" id="calcBaseRate">BDT 7700</td>
+              </tr>
+              <tr>
+                <td style="text-align: center;">2</td>
+                <td>Intercity Transport (Per Person)</td>
+                <td style="text-align: right;" id="calcTransitRate">BDT 1800</td>
+              </tr>
+              <tr>
+                <td style="text-align: center;">3</td>
+                <td>4x4 Safari Jeep Cost</td>
+                <td style="text-align: right;" id="calcJeepExpense">BDT 0</td>
+              </tr>
+              <tr>
+                <td style="text-align: center;">4</td>
+                <td>Group Discount (5+ Travelers = 10%)</td>
+                <td style="text-align: right;" id="calcDiscount">BDT 0</td>
+              </tr>
+              <tr style="background-color: #f1f5f9; font-weight: 700;">
+                <td style="text-align: center;">-</td>
+                <td>SUBTOTAL</td>
+                <td style="text-align: right;" id="calcSubtotal">BDT 9500</td>
+              </tr>
+              <tr style="background-color: #e0f2fe; font-weight: 700;">
+                <td style="text-align: center; color: var(--primary);">&#10004;</td>
+                <td style="color: var(--primary);">TOTAL ESTIMATED COST</td>
+                <td style="text-align: right; color: var(--primary); font-size: 15px;" id="calcGrandTotal">BDT 9500</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div style="display: flex; gap: 12px;">
+          <button type="submit" class="action-btn">Submit Booking</button>
+          <button type="reset" class="action-btn secondary" style="background-color: #64748b;">Reset</button>
+        </div>
+
+        <div id="bookingReceipt" style="display: none; background: #ecfdf5; border: 1px solid #10b981; padding: 18px; border-radius: var(--radius); margin-top: 24px;">
+          <h3 style="color: #065f46; margin-bottom: 8px;">Reservation Request Logged</h3>
+          <p><strong>Lead Guest:</strong> <span id="rcptName"></span></p>
+          <p><strong>Package:</strong> <span id="rcptDest"></span></p>
+          <p><strong>Departure:</strong> <span id="rcptDate"></span></p>
+          <p><strong>Amount:</strong> <span id="rcptCost"></span></p>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <button id="scrollTopBtn" title="Back to top">&#8593;</button>
+
+  <footer>
+    <p>&copy; 2026 Sundarban Trails. Department of Computing &amp; Information System, Daffodil International University.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

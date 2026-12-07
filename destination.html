@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tour Destinations - Sundarban Trails</title>
+  <link rel="icon" type="image/jpeg" href="images/sundarbans.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a href="index.html" class="site-logo">Sundarban Trails</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="destination.html" class="active">Destinations</a></li>
+          <li><a href="package.html">Packages &amp; Pricing</a></li>
+          <li><a href="booking.html">Booking</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-wrapper">
+    <div class="breadcrumb-nav">
+      <a href="index.html">Home</a> &gt; <span>Destinations</span>
+    </div>
+
+    <h1 style="color: var(--primary); margin-bottom: 12px;">Explore Featured Destinations</h1>
+    <p style="color: var(--text-muted); margin-bottom: 24px;">Filter destination cards by geographic region without reloading the page.</p>
+
+    <!-- Clean Region Filter Panel -->
+    <div class="filter-panel">
+      <div class="filter-group">
+        <label for="regionFilter">Filter by Region:</label>
+        <select id="regionFilter" class="form-field" style="width: auto; min-width: 180px;">
+          <option value="all">All Regions</option>
+          <option value="coastal">Coastal Bay</option>
+          <option value="northeast">Northeast Greens</option>
+          <option value="hills">Chittagong Hill Tracts</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Cards Grid -->
+    <div class="card-grid" id="destinationsGrid">
+      <div class="preview-card destination-card-unit" data-region="coastal">
+        <img src="images/sundarbans.jpg" alt="Sundarbans Mangrove Channel">
+        <div class="preview-card-content">
+          <span class="meta-tag">Coastal Zone</span>
+          <h3>Sundarbans Safari</h3>
+          <p>3 Days / 2 Nights. Cruise into Kotka sanctuary canals with armed forest security escorts.</p>
+          <div class="price-text">Base: BDT 7,700</div>
+          <a href="destination-details.html?dest=sundarban" class="action-btn secondary">View Itinerary</a>
+        </div>
+      </div>
+
+      <div class="preview-card destination-card-unit" data-region="coastal">
+        <img src="images/coxsbazar.jpg" alt="Cox's Bazar Sea Beach">
+        <div class="preview-card-content">
+          <span class="meta-tag">Coastal Zone</span>
+          <h3>Cox's Bazar Trip</h3>
+          <p>3 Days / 2 Nights. Experience marine drive excursions, Kolatoli beaches, and Inani corals.</p>
+          <div class="price-text">Base: BDT 5,300</div>
+          <a href="destination-details.html?dest=coxsbazar" class="action-btn secondary">View Itinerary</a>
+        </div>
+      </div>
+
+      <div class="preview-card destination-card-unit" data-region="northeast">
+        <img src="images/sylhet.jpg" alt="Sylhet Sreemangal and Jaflong">
+        <div class="preview-card-content">
+          <span class="meta-tag">Northeast Zone</span>
+          <h3>Sylhet Sreemangal &amp; Jaflong</h3>
+          <p>2 Days / 1 Night. Tour rolling tea estates, Lawachara rain forest, and Piyain riverbed.</p>
+          <div class="price-text">Base: BDT 4,500</div>
+          <a href="destination-details.html?dest=sylhet" class="action-btn secondary">View Itinerary</a>
+        </div>
+      </div>
+
+      <div class="preview-card destination-card-unit" data-region="hills">
+        <img src="images/bandarban.jpg" alt="Bandarban Nilgiri Hilltop">
+        <div class="preview-card-content">
+          <span class="meta-tag">Hill Tracts</span>
+          <h3>Bandarban Hills</h3>
+          <p>3 Days / 2 Nights. Ride 4x4 Chander Gari to Nilgiri summit and tribal viewpoints.</p>
+          <div class="price-text">Base: BDT 6,900</div>
+          <a href="destination-details.html?dest=bandarban" class="action-btn secondary">View Itinerary</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <button id="scrollTopBtn" title="Back to top">&#8593;</button>
+
+  <footer>
+    <p>&copy; 2026 Sundarban Trails. Department of Computing &amp; Information System, Daffodil International University.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

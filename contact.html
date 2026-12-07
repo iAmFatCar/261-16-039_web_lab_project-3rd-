@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Agency - Sundarban Trails</title>
+  <link rel="icon" type="image/jpeg" href="images/sundarbans.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a href="index.html" class="site-logo">Sundarban Trails</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="destination.html">Destinations</a></li>
+          <li><a href="package.html">Packages &amp; Pricing</a></li>
+          <li><a href="booking.html">Booking</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-wrapper">
+    <div class="breadcrumb-nav">
+      <a href="index.html">Home</a> &gt; <span>Contact</span>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; margin-bottom: 40px;">
+      <div>
+        <h1 style="color: var(--primary); margin-bottom: 12px;">Office Information</h1>
+        <p style="color: var(--text-muted); margin-bottom: 20px;">Feel free to drop by our Dhaka support office or reach out via phone for specialized group packages.</p>
+        
+        <p style="margin-bottom: 10px;"><strong>Physical Office:</strong> Sundarban Tower, Mirpur 14, Dhaka, Bangladesh</p>
+        <p style="margin-bottom: 10px;"><strong>Hotline Service:</strong> 01385689458</p>
+        <p style="margin-bottom: 10px;"><strong>General Inquiries:</strong> info@sundarbantrails.com</p>
+        <p style="margin-bottom: 10px;"><strong>Hours:</strong> Saturday &ndash; Thursday (9:00 AM &ndash; 8:00 PM)</p>
+      </div>
+
+      <div class="form-card" style="margin: 0; max-width: 100%;">
+        <h2 style="color: var(--primary); font-size: 20px; margin-bottom: 16px;">Direct Inquiry Form</h2>
+        <form id="agencyContactForm">
+          <div class="input-row">
+            <label for="senderName">Your Name</label>
+            <input type="text" id="senderName" class="form-field" required>
+          </div>
+          <div class="input-row">
+            <label for="senderEmail">Email</label>
+            <input type="email" id="senderEmail" class="form-field" required>
+          </div>
+          <div class="input-row">
+            <label for="senderSubject">Subject</label>
+            <input type="text" id="senderSubject" class="form-field" required>
+          </div>
+          <div class="input-row">
+            <label for="senderMsg">Message Content</label>
+            <textarea id="senderMsg" class="form-field" rows="3" required></textarea>
+          </div>
+          <button type="submit" class="action-btn">Send Message</button>
+        </form>
+      </div>
+    </div>
+
+    <section class="faq-block">
+      <h2 style="color: var(--primary); text-align: center; margin-bottom: 24px;">Frequently Asked Questions</h2>
+      <div style="max-width: 720px; margin: 0 auto;">
+        <div class="accordion-unit">
+          <div class="accordion-header">Are catering meals included in your tour packages? <span>+</span></div>
+          <div class="accordion-body">Yes. Full buffet dining is served onboard the Sundarbans ship and Sylhet tours, while complimentary breakfast is included with Cox's Bazar and Bandarban resort reservations.</div>
+        </div>
+        <div class="accordion-unit">
+          <div class="accordion-header">What qualifications trigger the group discount? <span>+</span></div>
+          <div class="accordion-body">Any party of five or more travelers automatically receives an immediate 10% reduction off the computed subtotal in our live estimator.</div>
+        </div>
+        <div class="accordion-unit">
+          <div class="accordion-header">Can tourists select budget non-AC bus or train transit? <span>+</span></div>
+          <div class="accordion-body">Yes. Travelers can select non-AC coach or train express options on the booking form to reduce overall package expenses.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button id="scrollTopBtn" title="Back to top">&#8593;</button>
+
+  <footer>
+    <p>&copy; 2026 Sundarban Trails. Department of Computing &amp; Information System, Daffodil International University.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
