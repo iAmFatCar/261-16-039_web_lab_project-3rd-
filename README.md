@@ -12,8 +12,8 @@
 ---
 
 ### Key Features
-* **Multi-Page Web Architecture:** Dedicated interfaces for Home, Destinations, Tour Packages, Real-Time Booking, and Contact.
-* **Modern Aesthetic:** Custom CSS variables, frosted-glass styling, and mobile GPU hardware-acceleration.
-* **Dynamic Cost Calculator:** Real-time group price estimation with automated 10% discount logic for parties of 4 or more.
-* **Destination Filters:** Category-based client-side sorting across Bangladesh's major tourist regions.
-* **Client-Side Form Validation:** Bangladeshi mobile number verification (`01...`) and instant reservation slip generation.
+* **Multi-Page Web Architecture:** Dedicated interfaces for Home, Destinations, Tour Packages, Real-Time Booking and Contact.
+* **Modern Aesthetic:** Custom CSS variables, frosted-glass styling.
+* **Dynamic Cost Calculator:** Real-time group price estimation with automated 10% discount logic for parties of 5 or more.
+* **Destination Filters: Sundarbans, cox's bazar, Sylhet and Bandarban.
+
